@@ -1,0 +1,9 @@
+# robots.txt for Color Box
+User-agent: *
+Allow: /
+
+# Allow OAI-SearchBot specifically
+User-agent: OAI-SearchBot
+Allow: /
+
+Sitemap: https://colorboxireland.com/sitemap.xml

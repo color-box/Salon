@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Box Salon | Hair Colour & Keratin Specialist, Arklow</title>
+    <meta name="description"
+        content="Color Box is a boutique hair salon in Arklow, Co. Wicklow. Specialist in hair colour, keratin treatments and cutting, with 25+ years experience. Book online or call 087 326 0060.">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://colorboxireland.com/">
+    <meta property="og:title" content="Color Box Salon | Hair Colour & Keratin Specialist, Arklow">
+    <meta property="og:description"
+        content="Specialist hair colour and keratin treatments in Arklow. Book online or call 087 326 0060.">
+    <meta property="og:image" content="images/hero_bg.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..600&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Cal.com embed loader (free, unlimited event types) -->
+    <script>
+        (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]); } else p(cal, ar); return; } p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+        Cal("init", { origin: "https://cal.com" });
+    </script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ===== Header ===== -->
+    <header id="header">
+        <div class="wrap">
+            <nav>
+                <a href="#top" class="logo">Color Box</a>
+                <div class="nav-links">
+                    <a href="#about">About</a>
+                    <a href="#services">Services</a>
+                    <a href="#contact">Contact</a>
+                    <button class="btn btn-primary" data-book-open>Book Now</button>
+                </div>
+                <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== Mobile nav ===== -->
+    <div class="mobile-nav" id="mobile-nav">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+        <button class="btn btn-primary" data-book-open>Book an Appointment</button>
+    </div>
+
+    <main id="top">
+        <!-- ===== Hero ===== -->
+        <section class="hero">
+            <div class="hero-bg">
+                <!-- To change this photo later, replace images/hero_bg.png -->
+                <img src="images/hero_bg.png" alt="">
+            </div>
+            <div class="wrap">
+                <div class="hero-inner">
+                    <span class="eyebrow reveal">Hair Colour &amp; Keratin Specialist · Arklow</span>
+                    <h1 class="h-xl reveal d1">Beautiful hair,<br>made simple.</h1>
+                    <p class="lead reveal d2">A calm, one-to-one studio in Arklow with 25 years of colour and keratin
+                        expertise. Book online in under a minute — no payment needed.</p>
+                    <div class="hero-actions reveal d3">
+                        <button class="btn btn-light" data-book-open>Book an Appointment</button>
+                        <a href="tel:+353873260060" class="btn btn-ghost-light">Call 087 326 0060</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== About ===== -->
+        <section id="about">
+            <div class="wrap">
+                <div class="about-grid">
+                    <div class="about-img reveal">
+                        <!-- Swap later: replace images/service_keratine.png -->
+                        <img src="images/service_keratine.png" alt="Inside the Color Box studio">
+                    </div>
+                    <div class="reveal d1">
+                        <span class="eyebrow">The Stylist</span>
+                        <h2 class="h-lg">25 years of craft, one chair at a time.</h2>
+                        <div class="stats">
+                            <div class="stat"><strong>25+</strong><span>Years experience</span></div>
+                            <div class="stat"><strong>8</strong><span>Years in Arklow</span></div>
+                            <div class="stat"><strong>1:1</strong><span>Private service</span></div>
+                        </div>
+                        <p>Color Box is an independent, one-to-one studio where technique meets care. Founded by a master
+                            stylist with experience across Poland and Ireland, specialising in the craft of colour and
+                            the science of keratin.</p>
+                        <p>No rush, no crowd — just honest advice, healthy results, and your appointment.</p>
+                        <button class="btn btn-outline" data-book-open>Book with the stylist</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Services ===== -->
+        <section id="services" class="bg-2">
+            <div class="wrap">
+                <div class="section-head center reveal">
+                    <span class="eyebrow">Services</span>
+                    <h2 class="h-lg">What we do</h2>
+                    <p class="lead">Three specialities, all booked online. New here? Your first visit starts with a quick
+                        consultation.</p>
+                </div>
+                <div class="services-grid">
+                    <article class="service-card reveal">
+                        <div class="thumb"><img src="images/service_colour.png" alt="Hair colour"></div>
+                        <div class="body">
+                            <h3>Colour</h3>
+                            <p>Soft, natural blends or a bold change — planned with a designer's eye and 25 years of
+                                colour knowledge. Hair health always comes first.</p>
+                            <button class="btn btn-primary" data-book-open data-service="colour">Book Colour</button>
+                        </div>
+                    </article>
+                    <article class="service-card reveal d1">
+                        <div class="thumb"><img src="images/service_keratine.png" alt="Keratin treatment"></div>
+                        <div class="body">
+                            <h3>Keratin Treatment</h3>
+                            <p>Professional-grade smoothing that calms frizz and adds shine, leaving hair glossy and easy
+                                to manage for months.</p>
+                            <button class="btn btn-primary" data-book-open data-service="keratin">Book Keratin</button>
+                        </div>
+                    </article>
+                    <article class="service-card reveal d2">
+                        <div class="thumb"><img src="images/service_cut.png" alt="Cut and blowdry"></div>
+                        <div class="body">
+                            <h3>Cut &amp; Blowdry</h3>
+                            <p>A precise cut and polished finish, shaped to suit your features and lifestyle long after
+                                you leave the chair.</p>
+                            <button class="btn btn-primary" data-book-open data-service="cut">Book Cut &amp; Blowdry</button>
+                        </div>
+                    </article>
+                </div>
+                <p class="services-note reveal">First time at Color Box?
+                    <a href="#" data-book-open data-start="new" style="color:var(--accent-ink);font-weight:600;">Start
+                        with a consultation →</a>
+                </p>
+            </div>
+        </section>
+
+        <!-- ===== Gallery ===== -->
+        <section id="gallery">
+            <div class="wrap">
+                <div class="section-head center reveal">
+                    <span class="eyebrow">Recent Work</span>
+                    <h2 class="h-lg">Gallery</h2>
+                </div>
+                <div class="gallery reveal">
+                    <!-- Swap any photo later by replacing the matching file in /images -->
+                    <a href="#"><img src="images/gallery_colour.png" alt="Colour work"></a>
+                    <a href="#"><img src="images/gallery_keratine.png" alt="Keratin finish"></a>
+                    <a href="#"><img src="images/service_colour.png" alt="Colour detail"></a>
+                    <a href="#"><img src="images/service_cut.png" alt="Cut and finish"></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Booking band ===== -->
+        <section id="book" class="bg-dark book-band">
+            <div class="wrap">
+                <div class="book-grid">
+                    <div class="book-cta reveal">
+                        <span class="eyebrow" style="color:#e9d9c8;">Online Booking</span>
+                        <h2 class="h-lg">Book in under a minute</h2>
+                        <p>Pick a Thursday or Friday slot that suits you. No deposit, no card details — you simply
+                            reserve your time and we'll see you in the studio.</p>
+                        <button class="btn btn-light" data-book-open>Book an Appointment</button>
+                    </div>
+                    <div class="hours reveal d1">
+                        <h3>Opening Hours</h3>
+                        <ul>
+                            <li class="off"><span>Mon – Wed</span><span>Closed</span></li>
+                            <li class="on"><span>Thursday</span><span>9:00 – 18:00</span></li>
+                            <li class="on"><span>Friday</span><span>9:00 – 18:00</span></li>
+                            <li class="off"><span>Saturday</span><span>By request</span></li>
+                            <li class="off"><span>Sunday</span><span>Closed</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Testimonials ===== -->
+        <section id="reviews">
+            <div class="wrap">
+                <div class="section-head center reveal">
+                    <span class="eyebrow">Reviews</span>
+                    <h2 class="h-lg">What clients say</h2>
+                </div>
+                <div class="tgrid">
+                    <div class="tcard reveal">
+                        <div class="stars" aria-label="5 out of 5">★★★★★</div>
+                        <blockquote>"The only person I trust with my colour. The precision really shows."</blockquote>
+                        <cite>Sarah J.</cite>
+                    </div>
+                    <div class="tcard reveal d1">
+                        <div class="stars" aria-label="5 out of 5">★★★★★</div>
+                        <blockquote>"A lovely, calm space. One-to-one means full attention and my hair has never been
+                            healthier."</blockquote>
+                        <cite>Elena M.</cite>
+                    </div>
+                    <div class="tcard reveal d2">
+                        <div class="stars" aria-label="5 out of 5">★★★★★</div>
+                        <blockquote>"The keratin treatment is life-changing. No more frizz, just shine."</blockquote>
+                        <cite>Kate W.</cite>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Contact ===== -->
+        <section id="contact" class="bg-2">
+            <div class="wrap">
+                <div class="section-head center reveal">
+                    <span class="eyebrow">Get in touch</span>
+                    <h2 class="h-lg">Contact Color Box</h2>
+                </div>
+                <div class="contact-grid reveal">
+                    <a class="contact-card" href="tel:+353873260060">
+                        <span class="ic">📞</span>
+                        <h3>Call</h3>
+                        <span class="big">087 326 0060</span>
+                        <small>Thursdays &amp; Fridays, 9–6</small>
+                    </a>
+                    <a class="contact-card"
+                        href="https://wa.me/353873260060?text=Hi%20Color%20Box%2C%20I%27d%20like%20to%20book%20an%20appointment."
+                        target="_blank" rel="noopener">
+                        <span class="ic">💬</span>
+                        <h3>WhatsApp</h3>
+                        <span class="big">087 326 0060</span>
+                        <small>Message anytime</small>
+                    </a>
+                    <a class="contact-card" href="https://www.instagram.com/colorboxireland" target="_blank"
+                        rel="noopener">
+                        <span class="ic">📸</span>
+                        <h3>Instagram</h3>
+                        <span class="big">@colorboxireland</span>
+                        <small>See our latest work</small>
+                    </a>
+                </div>
+                <div class="map reveal">
+                    <iframe src="https://www.google.com/maps?q=Arklow,+Co.+Wicklow,+Ireland&output=embed"
+                        title="Color Box location — Arklow, Co. Wicklow" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <p class="addr-note reveal">Based in Arklow, Co. Wicklow. The exact studio address is shared when your
+                    appointment is confirmed.</p>
+            </div>
+        </section>
+
+        <!-- ===== FAQ ===== -->
+        <section id="faq">
+            <div class="wrap">
+                <div class="section-head center reveal">
+                    <span class="eyebrow">Information</span>
+                    <h2 class="h-lg">Frequently asked</h2>
+                </div>
+                <div class="faq reveal">
+                    <div class="faq-item">
+                        <button class="faq-q">How do I book? <span class="pm">+</span></button>
+                        <div class="faq-a">
+                            <p>Tap any “Book” button to choose your service and pick a Thursday or Friday slot. New
+                                clients start with a quick consultation. You can also call or WhatsApp 087 326 0060, or
+                                message @colorboxireland.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-q">I'm a new client — what do I book? <span class="pm">+</span></button>
+                        <div class="faq-a">
+                            <p>For your first visit, choose “I'm a new client” and book a consultation. We'll plan the
+                                right colour or treatment for your hair, then book your service.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-q">Do I pay anything to book online? <span class="pm">+</span></button>
+                        <div class="faq-a">
+                            <p>No. Booking online simply reserves your time — no card details and no payment are taken on
+                                the website. You settle in the studio.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-q">What days are you open? <span class="pm">+</span></button>
+                        <div class="faq-a">
+                            <p>Thursdays and Fridays, 9:00–18:00, are our main salon days. For other days, get in touch
+                                and we'll do our best to fit you in.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer>
+        <div class="wrap">
+            <span class="footer-logo">Color Box</span>
+            <p class="footer-meta">Arklow, Co. Wicklow · <a href="tel:+353873260060">087 326 0060</a> ·
+                <a href="https://www.instagram.com/colorboxireland" target="_blank" rel="noopener">@colorboxireland</a>
+            </p>
+            <nav class="footer-nav">
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <p class="copyright">© 2026 Color Box Salon · Specialist Hair Colour &amp; Keratin</p>
+        </div>
+    </footer>
+
+    <!-- ===== Sticky mobile book bar ===== -->
+    <div class="book-bar" id="book-bar">
+        <button class="btn btn-primary" data-book-open>Book Appointment</button>
+        <a class="btn btn-outline btn-call" href="tel:+353873260060" aria-label="Call">Call</a>
+    </div>
+
+    <!-- ===== Booking modal ===== -->
+    <div class="modal" id="booking-modal" aria-hidden="true">
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-card" role="dialog" aria-modal="true" aria-label="Book an appointment">
+            <button class="modal-close" data-close aria-label="Close">×</button>
+
+            <!-- Step 1: new vs returning -->
+            <div class="bm-step active" data-step="start">
+                <h3>Book your appointment</h3>
+                <p>Have you visited Color Box before?</p>
+                <div class="bm-choices">
+                    <button class="bm-choice" data-go="new">
+                        <span class="em">✨</span>
+                        <span class="txt"><strong>I'm a new client</strong><span>First visit starts with a
+                                consultation</span></span>
+                    </button>
+                    <button class="bm-choice" data-go="returning">
+                        <span class="em">💇</span>
+                        <span class="txt"><strong>I'm a returning client</strong><span>Go straight to booking a
+                                service</span></span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Step: new client -> consultation -->
+            <div class="bm-step" data-step="new">
+                <button class="bm-back" data-back>← Back</button>
+                <h3>Welcome! Let's start with a consultation</h3>
+                <div class="bm-consult">For your first visit we begin with a short consultation, so we can plan the
+                    right colour or treatment for your hair. You can book your service straight after.</div>
+                <button class="btn btn-primary btn-block" data-book="consultation">Book a Consultation</button>
+            </div>
+
+            <!-- Step: returning client -> choose service -->
+            <div class="bm-step" data-step="returning">
+                <button class="bm-back" data-back>← Back</button>
+                <h3>Choose your service</h3>
+                <div class="bm-services">
+                    <button class="bm-service" data-book="colour">
+                        <span class="em">🎨</span>
+                        <span class="txt"><strong>Colour</strong><span>Tint, balayage, full colour</span></span>
+                    </button>
+                    <button class="bm-service" data-book="keratin">
+                        <span class="em">✨</span>
+                        <span class="txt"><strong>Keratin Treatment</strong><span>Smoothing &amp; shine</span></span>
+                    </button>
+                    <button class="bm-service" data-book="cut">
+                        <span class="em">✂️</span>
+                        <span class="txt"><strong>Cut &amp; Blowdry</strong><span>Cut and polished finish</span></span>
+                    </button>
+                </div>
+                <p class="bm-note">First time here? <a href="#" data-go="new">Start with a consultation</a></p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        /* =========================================================
+           BOOKING — Cal.com (free plan, UNLIMITED event types)
+           ---------------------------------------------------------
+           1) CAL_USERNAME : your Cal.com username (cal.com/USERNAME).
+           2) CAL_EVENTS   : the event "slug" for each service — the
+                             part after your username in the link, e.g.
+                             cal.com/lillamazur/colour  ->  "colour".
+           See SETUP-GUIDE.md for the 5-minute setup.
+           ========================================================= */
+        const CAL_USERNAME = "colorbox";
+        const CAL_EVENTS = {
+            consultation: "consultation",
+            colour:       "color",
+            keratin:      "keratin-treatment",
+            cut:          "cut-blowdry"
+        };
+
+        /* ---- Cal.com popup ---- */
+        function openCal(service) {
+            const slug = CAL_EVENTS[service] || CAL_EVENTS.consultation;
+            const calLink = CAL_USERNAME + "/" + slug;
+            closeBookingModal();
+            if (window.Cal) {
+                Cal("modal", { calLink: calLink, config: { layout: "month_view" } });
+            } else {
+                window.open("https://cal.com/" + calLink, "_blank", "noopener");
+            }
+            return false;
+        }
+
+        /* ---- Booking modal ---- */
+        const modal = document.getElementById("booking-modal");
+        let pendingService = null; // service chosen from a card, used after the new/returning gate
+        function showStep(name) {
+            modal.querySelectorAll(".bm-step").forEach(s => s.classList.toggle("active", s.dataset.step === name));
+        }
+        function openBookingModal(service, startStep) {
+            pendingService = service || null;
+            showStep(startStep || "start");
+            modal.classList.add("open");
+            modal.setAttribute("aria-hidden", "false");
+            document.body.style.overflow = "hidden";
+        }
+        function closeBookingModal() {
+            modal.classList.remove("open");
+            modal.setAttribute("aria-hidden", "true");
+            document.body.style.overflow = "";
+        }
+
+        document.addEventListener("click", (e) => {
+            const openEl = e.target.closest("[data-book-open]");
+            const goEl = e.target.closest("[data-go]");
+            const bookEl = e.target.closest("[data-book]");
+            const closeEl = e.target.closest("[data-close]");
+            const backEl = e.target.closest("[data-back]");
+
+            if (openEl) { e.preventDefault(); openBookingModal(openEl.dataset.service, openEl.dataset.start); return; }
+            if (bookEl) { e.preventDefault(); openCal(bookEl.dataset.book); return; }
+            if (goEl) {
+                e.preventDefault();
+                // Returning client who already picked a service from a card → skip the list
+                if (goEl.dataset.go === "returning" && pendingService) { openCal(pendingService); }
+                else { showStep(goEl.dataset.go); }
+                return;
+            }
+            if (backEl) { e.preventDefault(); showStep("start"); return; }
+            if (closeEl) { e.preventDefault(); closeBookingModal(); return; }
+        });
+        document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeBookingModal(); });
+
+        /* ---- Header + sticky bar on scroll ---- */
+        const header = document.getElementById("header");
+        const bookBar = document.getElementById("book-bar");
+        window.addEventListener("scroll", () => {
+            header.classList.toggle("scrolled", window.scrollY > 60);
+            bookBar.classList.toggle("show", window.scrollY > 500);
+        });
+
+        /* ---- Mobile nav ---- */
+        const burger = document.getElementById("burger");
+        const mobileNav = document.getElementById("mobile-nav");
+        function toggleNav() {
+            const open = burger.classList.toggle("open");
+            mobileNav.classList.toggle("open", open);
+            burger.setAttribute("aria-expanded", open ? "true" : "false");
+            document.body.style.overflow = open ? "hidden" : "";
+        }
+        burger.addEventListener("click", toggleNav);
+        mobileNav.querySelectorAll("a, button").forEach(el => el.addEventListener("click", () => {
+            burger.classList.remove("open");
+            mobileNav.classList.remove("open");
+            document.body.style.overflow = "";
+        }));
+
+        /* ---- FAQ ---- */
+        document.querySelectorAll(".faq-q").forEach(q => q.addEventListener("click", () => {
+            q.parentElement.classList.toggle("open");
+        }));
+
+        /* ---- Reveal on scroll ---- */
+        const io = new IntersectionObserver((entries) => {
+            entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } });
+        }, { threshold: 0.12 });
+        document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+    </script>
+</body>
+
+</html>

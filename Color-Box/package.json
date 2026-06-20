@@ -1,0 +1,19 @@
+{
+  "name": "color-box-salon",
+  "version": "1.0.0",
+  "description": "Premium hair salon website for Color Box, Arklow.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx -y serve .",
+    "dev": "npx -y serve ."
+  },
+  "keywords": [
+    "salon",
+    "hair",
+    "arklow",
+    "color",
+    "keratine"
+  ],
+  "author": "Antigravity",
+  "license": "ISC"
+}
